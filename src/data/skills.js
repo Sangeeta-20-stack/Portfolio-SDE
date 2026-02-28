@@ -9,7 +9,8 @@ import {
   SiMongodb,
   SiFigma,
   SiTensorflow,
-  SiPytorch
+  SiPytorch,
+  SiMysql
 } from "react-icons/si";
 
 import { FiCpu, FiTool, FiBarChart2, FiActivity } from "react-icons/fi";
@@ -32,13 +33,14 @@ export const skills = {
   "Databases & Tools": [
     { id: 11, name: "MongoDB", icon: SiMongodb, level: "Intermediate", experience: "1.5+ years" },
     { id: 12, name: "Git & GitHub", icon: FiTool, level: "Advanced", experience: "2+ years" },
-    { id: 13, name: "Figma", icon: SiFigma, level: "Intermediate", experience: "1+ years" },
+     { id: 13, name: "MySQL (SQL)", icon: SiMysql, level: "Intermediate", experience: "1+ years" },
+    { id: 14, name: "Figma", icon: SiFigma, level: "Intermediate", experience: "1+ years" },
   ],
   "Machine Learning & Data Science": [
-    { id: 14, name: "Pandas & NumPy", icon: FiBarChart2, level: "Advanced", experience: "2+ years" },
-    { id: 15, name: "Matplotlib & Seaborn", icon: FiBarChart2, level: "Advanced", experience: "2+ years" },
-    { id: 16, name: "Machine Learning", icon: FiActivity, level: "Intermediate", experience: "1+ years" },
-    { id: 17, name: "Scikit-Learn", icon: FiTool, level: "Intermediate", experience: "1+ years" },
-    { id: 18, name: "TensorFlow / PyTorch", icon: SiTensorflow, level: "Beginner", experience: "0.5+ years" },
+    { id: 15, name: "Pandas & NumPy", icon: FiBarChart2, level: "Advanced", experience: "2+ years" },
+    { id: 16, name: "Matplotlib & Seaborn", icon: FiBarChart2, level: "Advanced", experience: "2+ years" },
+    { id: 17, name: "Machine Learning", icon: FiActivity, level: "Intermediate", experience: "1+ years" },
+    { id: 18, name: "Scikit-Learn", icon: FiTool, level: "Intermediate", experience: "1+ years" },
+    { id: 19, name: "TensorFlow / PyTorch", icon: SiTensorflow, level: "Beginner", experience: "0.5+ years" },
   ],
 };

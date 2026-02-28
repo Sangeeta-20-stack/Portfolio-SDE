@@ -12,7 +12,7 @@ export default function Projects() {
       : projects.filter((p) => p.category === active);
 
   return (
-    <section id="projects" className="relative bg-bg text-text py-28 overflow-hidden">
+    <section id="projects" className="relative bg-black text-white py-28 overflow-hidden">
       <div className="max-w-6xl mx-auto px-6">
 
         {/* ===== Heading ===== */}
@@ -24,17 +24,17 @@ export default function Projects() {
           className="flex flex-col items-center mb-14"
         >
           <h2 className="text-4xl md:text-5xl font-extrabold text-center
-            bg-gradient-to-r from-cyan-300 via-blue-400 to-purple-400
+            bg-gradient-to-r from-lime-400 to-lime-300
             bg-clip-text text-transparent
-            drop-shadow-[0_0_18px_rgba(0,255,255,0.45)]">
+            drop-shadow-[0_0_18px_rgba(57,255,20,0.45)]">
             Projects
           </h2>
 
           {/* glowing underline */}
           <div className="relative mt-4 h-[3px] w-40 rounded-full overflow-hidden">
             <div className="absolute inset-0 bg-white/10 rounded-full" />
-            <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 animate-pulse" />
-            <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-4 bg-cyan-400/40 blur-xl rounded-full" />
+            <div className="absolute inset-0 bg-gradient-to-r from-lime-400 to-lime-300 animate-pulse" />
+            <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-4 bg-lime-400/40 blur-xl rounded-full" />
           </div>
         </motion.div>
 
@@ -48,8 +48,8 @@ export default function Projects() {
               transition duration-300 border backdrop-blur-xl
               ${
                 active === cat
-                  ? "bg-gradient-to-r from-cyan-500 to-blue-500 text-white border-transparent shadow-[0_0_15px_rgba(0,255,255,0.35)]"
-                  : "border-border text-gray-300 hover:text-white hover:border-cyan-400 hover:shadow-[0_0_12px_rgba(0,255,255,0.2)]"
+                  ? "bg-gradient-to-r from-lime-500 to-lime-400 text-black border-transparent shadow-[0_0_15px_rgba(57,255,20,0.35)]"
+                  : "border-white/20 text-gray-300 hover:text-white hover:border-lime-400 hover:shadow-[0_0_12px_rgba(57,255,20,0.2)]"
               }`}
             >
               {cat}
@@ -62,19 +62,19 @@ export default function Projects() {
           {filtered.map((p, index) => (
             <motion.div
               key={p.id}
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, y: 40, scale: 0.95 }}
+              whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.08, duration: 0.5 }}
               className="group relative rounded-2xl p-[1px]
-              bg-gradient-to-r from-cyan-500/40 via-blue-500/30 to-purple-500/40
-              hover:from-cyan-400 hover:to-purple-400 transition duration-300"
+              bg-gradient-to-r from-lime-500/40 via-lime-400/20 to-lime-500/40
+              hover:from-lime-400 hover:to-lime-300 transition duration-300"
             >
               {/* glass card */}
-              <div className="rounded-2xl bg-surface/85 backdrop-blur-xl
-              border border-white/5 overflow-hidden
-              group-hover:shadow-[0_0_35px_rgba(0,255,255,0.25)]
-              transition duration-300 flex flex-col h-full">
+              <div className="rounded-2xl bg-black/90 backdrop-blur-xl
+              border border-white/10 overflow-hidden
+              group-hover:shadow-[0_0_35px_rgba(57,255,20,0.25)]
+              group-hover:scale-[1.02] transition duration-300 flex flex-col h-full">
 
                 {/* ===== Image ===== */}
                 <div className="relative overflow-hidden">
@@ -92,7 +92,7 @@ export default function Projects() {
 
                   {/* Title */}
                   <h3 className="text-xl font-semibold mb-2
-                  bg-gradient-to-r from-cyan-200 to-blue-300
+                  bg-gradient-to-r from-lime-400 to-lime-300
                   bg-clip-text text-transparent">
                     {p.title}
                   </h3>
@@ -108,7 +108,7 @@ export default function Projects() {
                       <span
                         key={tech}
                         className="text-xs px-2.5 py-1 rounded-full
-                        bg-cyan-500/10 text-cyan-300 border border-cyan-400/20"
+                        bg-lime-400/10 text-lime-300 border border-lime-400/20"
                       >
                         {tech}
                       </span>
@@ -125,9 +125,9 @@ export default function Projects() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="p-2.5 rounded-lg
-                        bg-gradient-to-r from-cyan-500 to-blue-500
-                        text-white shadow-[0_0_12px_rgba(0,255,255,0.35)]
-                        hover:scale-105 hover:shadow-[0_0_18px_rgba(0,255,255,0.55)]
+                        bg-gradient-to-r from-lime-400 to-lime-300
+                        text-black shadow-[0_0_12px_rgba(57,255,20,0.35)]
+                        hover:scale-105 hover:shadow-[0_0_18px_rgba(57,255,20,0.55)]
                         transition"
                       >
                         <ExternalLink size={18} />
@@ -141,9 +141,9 @@ export default function Projects() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="p-2.5 rounded-lg
-                        border border-border text-gray-300
-                        hover:text-white hover:border-cyan-400
-                        hover:shadow-[0_0_12px_rgba(0,255,255,0.25)]
+                        border border-white/20 text-gray-300
+                        hover:text-black hover:border-lime-400
+                        hover:shadow-[0_0_12px_rgba(57,255,20,0.25)]
                         transition"
                       >
                         <Github size={18} />
